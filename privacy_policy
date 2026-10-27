@@ -1,6 +1,6 @@
 
 PRIVACY POLICY
-Last updated February 01, 2026
+Last updated October 27, 2026
 This Privacy Notice for tecashOnline ("we," "us," or "our"), describes how and why we might access, collect, store, use, and/or share ("process") your personal information when you use our services ("Services"), including when you:
 • Download and use our mobile application (Ram Tamil Calendar), or any other application of ours that links to this Privacy Notice
 ⚫ Engage with us in other related ways, including any marketing or events
@@ -42,15 +42,24 @@ This information is primarily needed to maintain the security and operation of o
 All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.
 Google API
 Our use of information received from Google APIs will adhere to Google API Services User Data Policy, including the Limited Use requirements.
-
+• Advertising and Google AdMob
+Ram Tamil Calendar 2026 uses Google AdMob to display advertisements. Depending on the SDK version, configuration, and applicable consent choices, Google and its advertising partners may collect and process information such as advertising IDs and other device identifiers, IP addresses, app interactions, and diagnostic information.
+This information may be used to provide and measure advertisements, analyze app performance, and help prevent fraud and abuse. Information may be transmitted from the device to Google or other relevant service providers.For more information, please review [Google's Privacy Policy](https://policies.google.com/privacy) and [Google Mobile Ads SDK Data disclosure](https://developers.google.com/admob/android/privacy/play-data-disclosure).
+• Personal Notes and Calendar Data
+The personal notes feature in Ram Tamil Calendar 2026 stores notes locally on the user's device. We do not intentionally transmit the contents of these locally stored notes to our servers. If future versions introduce cloud backup, synchronization, or other data transmission features, this Privacy Policy will be updated as necessary.
 
 2. HOW DO WE PROCESS YOUR INFORMATION?
 In Short: We process your information to provide, improve, and administer our Services, communicate with you, for security and fraud prevention, and to comply with law. We may also process your information for other purposes with your consent.
 We process your personal information for a variety of reasons, depending on how you interact with our Services, including:
+
 3. WHEN AND WITH WHOM DO WE SHARE YOUR PERSONAL INFORMATION?
 In Short: We may share information in specific situations described in this section and/or with the following third parties.
 We may need to share your personal information in the following situations:
-• Business Transfers. We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
+• Business Transfers
+We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company.
+• Advertising and Service Providers
+We may share information collected through third-party SDKs, including Google AdMob, with Google and relevant service providers for advertising delivery and measurement, analytics, security, and fraud prevention, as applicable. The information handled by these providers depends on the services used, SDK configuration, and applicable privacy choices.
+
 4. HOW LONG DO WE KEEP YOUR INFORMATION?
 In Short: We keep your information for as long as necessary to fulfill the purposes outlined in this Privacy Notice unless otherwise required by law.
 We will only keep your personal information for as long as it is necessary for the purposes set out in this Privacy Notice, unless a longer retention period is required or permitted by law (such as tax, accounting, or other legal requirements).
